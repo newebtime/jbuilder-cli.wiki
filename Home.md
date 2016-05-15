@@ -28,11 +28,13 @@ You will be able to add all the information for this project (author, website, e
 ```
 demo/               (Joomla website)
 src/                (Package root)
-	components/     (Components root)
-	libraries/      (Libraries root)
+    +-- components/     (Components root)
+    +-- libraries/      (Libraries root)
 ```
 
-For this tutorial we will go with de default structure.
+For this tutorial we will go with de default structure, and `todo` for the package name.
+
+> Warning: Currently no informations are asked expect the `name`.
 
 ### Install the requirement
 
@@ -50,3 +52,64 @@ Both are currently needed and mandatory to generate later the component entities
 > Warning. Currently the test/demo website need to be inside your project directory. Also currently the website need to be created using the `project:install`, I'll add later a way to use existant website.
 
 This step will take some time and need Internet to work. It will download the last version of Joomla and install it in the `demo/` project directory. Then, it will download the last version of FOF3 inside the `libraries` project directory and install it on the demo website.
+
+You should now have something like that
+
+```
+demo/
+    +-- (website files)
+src/
+    +-- components/
+    +-- libraries/
+    |     +-- fof/
+    |           +-- (library files)
+    +-- pgk_todo.xml
+```
+
+### Create a new component
+
+We need now to add the component itself.
+
+```
+$ php jbuilder component:add com_toto
+```
+
+Once again it will ask you for the default structure and informations, but for the component this time. We will use the default. For information, the default structure is the following:
+
+```
+com_name/
+    +-- backend/      (Admin component)
+    +-- frontend/     (Site component)
+    +-- language/     (Language directory)
+    +-- media/        (Media directory)
+```
+
+> Warning: Currently no informations are asked.
+
+This command will generate the default directories and files, and install the component in the demo website. Your structure should be now:
+```
+[...]
+src/
+    +-- components/
+    |     +-- com_todo/
+    |           +-- backend/
+    |                 +-- access.xml
+    |                 +-- config.xml
+    |                 +-- todo.php
+    |                 +-- todo.xml
+    |           +-- frontend/
+    |                 +-- todo.php
+    |           +-- language/
+    |           +-- media/
+    |           +-- todo.xml
+[...]
+```
+
+> Warning: The languages files are not generated yet
+
+And if you check on the administration of the demo website, you will notice that the component is already installed.
+
+> Warning: The package is not regenerated yet
+
+
+
