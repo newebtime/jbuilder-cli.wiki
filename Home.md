@@ -135,12 +135,15 @@ $ jbuilder project:init
  > todo
  Use the default structure?
  > yes
+
 $ jbuilder project:install
  > Setup MySQL informations
+
 $ jbuilder component:add com_todo
  Use the default structure?
  > yes
  Use the default informations?
  > yes
+
 $ jbuilder component:entity com_todo --name=todos
 ```
