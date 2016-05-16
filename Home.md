@@ -7,27 +7,29 @@ A small tutorial to show you how to create a `com_todo` component. I'll suppose 
 [Init the project](https://github.com/newebtime/jbuilder-cli/wiki#init-the-project)
 ```
 $ jbuilder project:init
- What is the package name?
- > todo
- Use the default structure?
- > yes
+    What is the package name?
+    > todo
+    Use the default structure?
+    > yes
 ```
 [Install the requirements](https://github.com/newebtime/jbuilder-cli/wiki#install-the-requirements)
 ```
 $ jbuilder project:install
- > Setup MySQL informations
+    > Setup MySQL informations
 ```
 [Create a new component](https://github.com/newebtime/jbuilder-cli/wiki#create-a-new-component)
 ```
 $ jbuilder component:add com_todo
- Use the default structure?
- > yes
- Use the default informations?
- > yes
+    Use the default structure?
+    > yes
+    Use the default informations?
+    > yes
 ```
 [Add a new entity](https://github.com/newebtime/jbuilder-cli/wiki#add-a-new-entity)
 ```
 $ jbuilder component:entity com_todo --name=todos
+    What table generator do you want to use for this entity?
+    > 0
 ```
 Enjoy ;-)
 
@@ -142,14 +144,16 @@ And if you check on the administration of the demo website, you will notice that
 
 Ok we have our component, now we need to add an entity to it. The `com_todo` is supposed to show a list of todos, so let call the entity `todos`
 
-> Warning: For now you will need first to create the database using phpMyAdmin. You need to follow FOF3 naming.
-
 ```
 $ jbuilder component:entity com_todo --name=todos
+    What table generator do you want to use for this entity?
+    > 0
 ```
 
-If you check now the component sources `src/components/com_todo` you can see that `MVC` and the layouts were automatically generated.
+The CLI will ask you is you want to load a default database table for this entity, create one using the builder or skip it (warning: the Model and Layouts cannot be generated without a table). We will use the `default` choice.
 
-> Warning, the layouts are not generated currently.
+> Warning: Only the `default` choice is working currently.
+
+If you check now the component sources `src/components/com_todo` you can see that `MVC` and the layouts were automatically generated.
 
 You can now go on the administrator of the demo website and start adding some todos.
