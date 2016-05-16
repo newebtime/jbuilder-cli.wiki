@@ -100,12 +100,14 @@ src/
     |           +-- frontend/
     |                 +-- todo.php
     |           +-- language/
+    |                 +-- backend/en-GB/
+    |                       +-- en-GB.com_todo.ini
+    |                 +-- frontend/en-GB/
+    |                       +-- en-GB.com_todo.ini
     |           +-- media/
     |           +-- todo.xml
 [...]
 ```
-
-> Warning: The languages files are not generated yet
 
 And if you check on the administration of the demo website, you will notice that the component is already installed.
 
