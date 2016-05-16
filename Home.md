@@ -20,7 +20,7 @@ $ cd todo
 We will need now to init the structure and informations of this project.
 
 ```
-$ php jbuilder project:init
+$ jbuilder project:init
 ```
 
 You will be able to add all the information for this project (author, website, ect) and change the default structure if needed. For information, the default structure is this following:
@@ -39,7 +39,7 @@ For this tutorial we will go with de default structure, and `todo` for the packa
 ### Install the requirement
 
 ```
-$ php jbuilder project:install
+$ jbuilder project:install
 ```
 
 The next step is to install the requirement:
@@ -71,7 +71,7 @@ src/
 We need now to add the component itself.
 
 ```
-$ php jbuilder component:add com_toto
+$ jbuilder component:add com_toto
 ```
 
 Once again it will ask you for the default structure and informations, but for the component this time. We will use the default. For information, the default structure is the following:
@@ -111,5 +111,34 @@ And if you check on the administration of the demo website, you will notice that
 
 > Warning: The package is not regenerated yet
 
+### Add a new entity
 
+Ok we have our component, now we need to add an entity to it. The `com_todo` is supposed to show a list of todos, so let call the entity `todos`
 
+> Warning: For now you will need first to create the database using phpMyAdmin. You need to follow FOF3 naming.
+
+```
+$ jbuilder component:entity com_todo --name=todos
+```
+
+If you check now the component sources `src/components/com_todo` you can see that `MVC` and the layouts were automatically generated.
+
+You can now go on the administrator of the demo website and start adding some todos.
+
+### Summary
+
+```
+$ jbuilder project:init
+ What is the package name?
+ > todo
+ Use the default structure?
+ > yes
+$ jbuilder project:install
+ > Setup MySQL informations
+$ jbuilder component:add com_todo
+ Use the default structure?
+ > yes
+ Use the default informations?
+ > yes
+$ jbuilder component:entity com_todo --name=todos
+```
