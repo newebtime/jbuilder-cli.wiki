@@ -1,10 +1,35 @@
-# Work In Progress
-
-***
-
 # Quick start
 
 A small tutorial to show you how to create a `com_todo` component. I'll suppose you already install the CLI using composer.
+
+## Summary
+
+[Init the project](https://github.com/newebtime/jbuilder-cli/wiki#init-the-project)
+```
+$ jbuilder project:init
+ What is the package name?
+ > todo
+ Use the default structure?
+ > yes
+```
+[Install the requirements](https://github.com/newebtime/jbuilder-cli/wiki#install-the-requirements)
+```
+$ jbuilder project:install
+ > Setup MySQL informations
+```
+[Create a new component](https://github.com/newebtime/jbuilder-cli/wiki#create-a-new-component)
+```
+$ jbuilder component:add com_todo
+ Use the default structure?
+ > yes
+ Use the default informations?
+ > yes
+```
+[Add a new entity](https://github.com/newebtime/jbuilder-cli/wiki#add-a-new-entity)
+```
+$ jbuilder component:entity com_todo --name=todos
+```
+Enjoy ;-)
 
 ## Create the project
 
@@ -36,7 +61,7 @@ For this tutorial we will go with de default structure, and `todo` for the packa
 
 > Warning: Currently no informations are asked expect the `name`.
 
-### Install the requirement
+### Install the requirements
 
 ```
 $ jbuilder project:install
@@ -125,25 +150,6 @@ $ jbuilder component:entity com_todo --name=todos
 
 If you check now the component sources `src/components/com_todo` you can see that `MVC` and the layouts were automatically generated.
 
+> Warning, the layouts are not generated currently.
+
 You can now go on the administrator of the demo website and start adding some todos.
-
-### Summary
-
-```
-$ jbuilder project:init
- What is the package name?
- > todo
- Use the default structure?
- > yes
-
-$ jbuilder project:install
- > Setup MySQL informations
-
-$ jbuilder component:add com_todo
- Use the default structure?
- > yes
- Use the default informations?
- > yes
-
-$ jbuilder component:entity com_todo --name=todos
-```
