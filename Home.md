@@ -11,6 +11,8 @@ $ jbuilder project:init
     > todo
     Use the default structure?
     > yes
+    Use the default informations?
+    > yes
 ```
 [Install the requirements](https://github.com/newebtime/jbuilder-cli/wiki#install-the-requirements)
 ```
@@ -60,8 +62,6 @@ src/                (Package root)
 ```
 
 For this tutorial we will go with de default structure, and `todo` for the package name.
-
-> Warning: Currently no informations are asked expect the `name`.
 
 ### Install the requirements
 
