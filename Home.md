@@ -76,7 +76,7 @@ The next step is to install the requirement:
 
 Both are currently needed and mandatory to generate later the component entities. It will also allow you later to link your new components inside the test website automatically.
 
-> Warning. Currently the test/demo website need to be inside your project directory. Also currently the website need to be created using the `project:install`, I'll add later a way to use existant website.
+> Warning. Currently the test/demo website need to be inside your project directory.
 
 This step will take some time and need Internet to work. It will download the last version of Joomla and install it in the `demo/` project directory. Then, it will download the last version of FOF3 inside the `libraries` project directory and install it on the demo website.
 
