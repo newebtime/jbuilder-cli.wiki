@@ -13,3 +13,8 @@ Options:
 Help:
  Download and install the dependency for the project (Joomla, FOF, package)
 ```
+
+## Limitations
+
+* Joomla installation need `git` to be installed
+* Joomla installation will not work on Windows
