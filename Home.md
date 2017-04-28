@@ -1,6 +1,6 @@
 # Quick start
 
-A small tutorial to show you how to create a `com_todo` component. I'll suppose you already install the CLI using composer.
+A small tutorial to show you how to create a `com_todo` component. I'll suppose you already installed the CLI using composer.
 
 ## Summary
 
@@ -11,7 +11,11 @@ $ jbuilder project:init
     > todo
     Use the default structure?
     > yes
-    Use the default informations?
+    Use the default informations (author, copyright, etc)? 
+    > yes
+    Add the demo in .gitignore?
+    > yes
+    Add the fof30 in .gitignore?
     > yes
 ```
 [Install the requirements](https://github.com/newebtime/jbuilder-cli/wiki#install-the-requirements)
@@ -24,7 +28,9 @@ $ jbuilder project:install
 $ jbuilder component:add com_todo
     Use the default structure?
     > yes
-    Use the default informations?
+    Use the default informations (author, copyright, etc)?
+    > yes
+    Install the component on the demo?
     > yes
 ```
 [Add a new entity](https://github.com/newebtime/jbuilder-cli/wiki#add-a-new-entity)
@@ -111,8 +117,6 @@ com_name/
     +-- media/        (Media directory)
 ```
 
-> Warning: Currently no informations are asked.
-
 This command will generate the default directories and files, and install the component in the demo website. Your structure should be now:
 ```
 [...]
@@ -138,8 +142,6 @@ src/
 
 And if you check on the administration of the demo website, you will notice that the component is already installed.
 
-> Warning: The package is not regenerated yet
-
 ### Add a new entity
 
 Ok we have our component, now we need to add an entity to it. The `com_todo` is supposed to show a list of todos, so let call the entity `todos`
@@ -152,8 +154,8 @@ $ jbuilder component:entity com_todo --name=todos
 
 The CLI will ask you is you want to load a default database table for this entity, create one using the builder or skip it (warning: the Model and Layouts cannot be generated without a table). We will use the `default` choice.
 
-> Warning: Only the `default` choice is working currently.
-
 If you check now the component sources `src/components/com_todo` you can see that `MVC` and the layouts were automatically generated.
 
 You can now go on the administrator of the demo website and start adding some todos.
+
+Of course if you want custom fields you can select `builder` instead of `default`. In this case the CLI will ask you which kind of fields you want to add. You can build your database table like that directly from the CLI (P.S: the `id` field is automaticaly generated).
